@@ -1,0 +1,94 @@
+.content-menu {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 20px;
+}
+
+.balance-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin: 10px;
+}
+.block {
+    position: relative;
+    box-shadow: 2px 2px lightgrey;
+    padding: 20px;
+    margin: 5px;
+    min-width: 100px;
+    max-height: 50px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    background-color: rgb(247, 252, 247);
+}
+.block:hover {
+    cursor: pointer;
+}
+.total {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 5px;
+}
+.form-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    margin: 5px;
+    box-shadow: 2px 2px 4px lightgrey;
+    width: 300px;
+    border-radius: 5px;
+}
+input {
+    padding: 20px;
+    margin: 5px;
+    border-radius: 5px;
+    width: auto;
+    max-width: 300px;
+} 
+.add-btn {
+    background-color: rgb(103, 90, 231);
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 2px solid rgb(133, 125, 230);
+    transition: all 0.2s ease;
+}
+.add-btn:hover {
+    cursor: pointer;
+    background-color: rgb(72, 64, 142);
+    border: 2px solid rgb(118, 108, 233);
+}
+.filter-balance {
+    padding: 20px;
+    margin: 5px;
+}
+.task-menu {
+    flex: 1;
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 2px 3px lightgrey;
+    min-height: 400px;
+}
+.income-card { 
+    border-left: 5px solid green; 
+    background-color: #e6f4ea;
+    margin: 5px;
+    padding: 10px;
+    list-style: none;
+}
+.expense-card { 
+    border-left: 5px solid red; 
+    background-color: #fce8e6;
+    margin: 5px;
+    padding: 10px;
+    list-style: none;
+}
+
